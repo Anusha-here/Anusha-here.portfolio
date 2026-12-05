@@ -1,9 +1,9 @@
-My Little Corner of the Internet💅
+#  My Little Corner of the Internet 💅
 
-Hey, Anusha here! Built my own portfolio. 
+Heyy!! Built my own portfolio. 
 
 Curious? Go have a look!
 
-👉 Visit My Portfolio
+👉 **[Visit My Portfolio](https://anusha-here.github.io/)**
 
 Thanks for stopping by! ♡
